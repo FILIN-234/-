@@ -1,0 +1,12 @@
+{
+  "label.krysha.hostile": "DANGEROUS",
+  "label.krysha.neutral": "PEACEFUL",
+  "label.krysha.leader": "LEADER",
+  "item.krysha.bat": "Bat",
+  "item.krysha.knife": "Knife",
+  "item.krysha.pipe": "Rebar",
+  "item.krysha.hostile_gangster_spawn_egg": "Dangerous Gang Spawn Egg",
+  "item.krysha.neutral_gangster_spawn_egg": "Peaceful Gang Spawn Egg",
+  "entity.krysha.hostile_gangster": "Gopnik",
+  "entity.krysha.neutral_gangster": "Gopnik"
+}

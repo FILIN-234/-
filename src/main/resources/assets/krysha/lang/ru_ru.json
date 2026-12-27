@@ -1,0 +1,12 @@
+{
+  "label.krysha.hostile": "ОПАСНЫЙ",
+  "label.krysha.neutral": "МИРНЫЙ",
+  "label.krysha.leader": "ЛИДЕР",
+  "item.krysha.bat": "Бита",
+  "item.krysha.knife": "Нож",
+  "item.krysha.pipe": "Арматура",
+  "item.krysha.hostile_gangster_spawn_egg": "Яйцо: опасная банда",
+  "item.krysha.neutral_gangster_spawn_egg": "Яйцо: мирная банда",
+  "entity.krysha.hostile_gangster": "Гопник",
+  "entity.krysha.neutral_gangster": "Гопник"
+}
